@@ -1,0 +1,1114 @@
+/* ==========================================
+   PROPERTY DETAILS PAGE
+========================================== */
+
+.details-page {
+  min-height: 100vh;
+
+  background: #f7f7f2;
+
+  padding: 40px 7%;
+
+  box-sizing: border-box;
+}
+
+
+/* ==========================================
+   BACK LINK
+========================================== */
+
+.back-link {
+  display: inline-block;
+
+  margin-bottom: 25px;
+
+  color: #527565;
+
+  text-decoration: none;
+
+  font-weight: 600;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+
+/* ==========================================
+   MAIN CONTAINER
+========================================== */
+
+.details-container {
+  max-width: 1100px;
+
+  margin: 0 auto;
+
+  background: white;
+
+  border-radius: 24px;
+
+  overflow: hidden;
+
+  box-shadow:
+    0 15px 45px
+    rgba(30, 50, 40, 0.08);
+}
+
+
+/* ==========================================
+   IMAGE
+========================================== */
+
+.details-image {
+  height: 300px;
+
+  background: linear-gradient(
+    135deg,
+    #dce8df,
+    #a9bdad
+  );
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  position: relative;
+}
+
+.details-image-icon {
+  font-size: 100px;
+}
+
+.details-available {
+  position: absolute;
+
+  top: 22px;
+
+  right: 22px;
+
+  padding: 9px 16px;
+
+  border-radius: 30px;
+
+  background: white;
+
+  color: #356048;
+
+  font-weight: 700;
+
+  font-size: 14px;
+}
+
+
+/* ==========================================
+   DETAILS CONTENT
+========================================== */
+
+.details-content {
+  padding: 45px;
+}
+
+.details-label {
+  margin: 0 0 10px;
+
+  color: #527565;
+
+  font-size: 13px;
+
+  font-weight: 700;
+
+  letter-spacing: 3px;
+}
+
+.details-content h1 {
+  margin: 0;
+
+  font-size: 42px;
+
+  color: #20251f;
+}
+
+.details-location {
+  margin-top: 12px;
+
+  color: #68716c;
+
+  font-size: 17px;
+}
+
+
+/* ==========================================
+   FEATURES
+========================================== */
+
+.details-features {
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, 1fr);
+
+  gap: 15px;
+
+  margin-top: 35px;
+}
+
+.detail-feature {
+  padding: 20px;
+
+  border: 1px solid #e0e5e1;
+
+  border-radius: 15px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 15px;
+}
+
+.detail-feature > span {
+  font-size: 25px;
+}
+
+.detail-feature strong {
+  display: block;
+
+  font-size: 17px;
+
+  color: #20251f;
+}
+
+.detail-feature small {
+  display: block;
+
+  margin-top: 4px;
+
+  color: #68716c;
+}
+
+
+/* ==========================================
+   PRICE
+========================================== */
+
+.price-section {
+  margin-top: 30px;
+
+  padding: 30px 0;
+
+  border-top: 1px solid #e0e5e1;
+
+  border-bottom: 1px solid #e0e5e1;
+
+  display: flex;
+
+  justify-content: space-between;
+}
+
+.price-section small {
+  display: block;
+
+  color: #68716c;
+
+  margin-bottom: 8px;
+}
+
+.rent-price {
+  font-size: 34px;
+
+  font-weight: 800;
+
+  color: #20251f;
+}
+
+.rent-price span {
+  font-size: 14px;
+
+  font-weight: 500;
+
+  color: #68716c;
+}
+
+.deposit {
+  text-align: right;
+}
+
+.deposit strong {
+  font-size: 22px;
+
+  color: #20251f;
+}
+
+
+/* ==========================================
+   OWNER CARD
+========================================== */
+
+.owner-card {
+  margin-top: 30px;
+
+  padding: 20px;
+
+  border: 1px solid #e0e5e1;
+
+  border-radius: 15px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 16px;
+}
+
+.owner-avatar {
+  width: 55px;
+
+  height: 55px;
+
+  border-radius: 50%;
+
+  background: #dce8df;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  font-size: 23px;
+
+  font-weight: 700;
+
+  color: #356048;
+}
+
+.owner-card small {
+  display: block;
+
+  color: #68716c;
+
+  margin-bottom: 4px;
+}
+
+.owner-card strong {
+  display: block;
+
+  color: #20251f;
+
+  font-size: 17px;
+}
+
+.owner-card span {
+  display: block;
+
+  color: #68716c;
+
+  font-size: 14px;
+
+  margin-top: 4px;
+}
+
+
+/* ==========================================
+   APPLICATION FORM
+========================================== */
+
+.application-form {
+  margin-top: 35px;
+
+  padding: 35px;
+
+  background: #f8faf8;
+
+  border: 1px solid #dfe7e1;
+
+  border-radius: 20px;
+}
+
+
+/* ==========================================
+   APPLICATION HEADING
+========================================== */
+
+.application-form-heading p {
+  margin: 0 0 8px;
+
+  color: #527565;
+
+  font-size: 12px;
+
+  font-weight: 800;
+
+  letter-spacing: 3px;
+}
+
+.application-form-heading h2 {
+  margin: 0;
+
+  color: #20251f;
+
+  font-size: 28px;
+}
+
+.application-form-heading span {
+  display: block;
+
+  margin-top: 8px;
+
+  color: #68716c;
+
+  font-size: 15px;
+}
+
+
+/* ==========================================
+   FORM SECTION
+========================================== */
+
+.form-section {
+  margin-top: 28px;
+}
+
+.form-section > label,
+.application-field label {
+  display: block;
+
+  margin-bottom: 9px;
+
+  color: #303832;
+
+  font-size: 14px;
+
+  font-weight: 700;
+}
+
+
+/* ==========================================
+   PEOPLE COUNTER
+========================================== */
+
+.people-counter {
+  display: flex;
+
+  align-items: center;
+
+  width: fit-content;
+
+  border: 1px solid #d5ddd7;
+
+  border-radius: 12px;
+
+  overflow: hidden;
+
+  background: white;
+}
+
+.people-counter button {
+  width: 48px;
+
+  height: 48px;
+
+  border: none;
+
+  background: #20382b;
+
+  color: white;
+
+  font-size: 25px;
+
+  cursor: pointer;
+}
+
+.people-counter button:hover {
+  background: #365846;
+}
+
+.people-counter > div {
+  width: 90px;
+
+  text-align: center;
+}
+
+.people-counter strong {
+  display: block;
+
+  color: #20251f;
+
+  font-size: 20px;
+}
+
+.people-counter span {
+  color: #68716c;
+
+  font-size: 12px;
+}
+
+
+/* ==========================================
+   FORM ROW
+========================================== */
+
+.form-row {
+  display: grid;
+
+  grid-template-columns:
+    1fr 1fr;
+
+  gap: 18px;
+
+  margin-top: 22px;
+}
+
+.application-field {
+  margin-top: 22px;
+}
+
+.form-row .application-field {
+  margin-top: 0;
+}
+
+
+/* ==========================================
+   INPUTS
+========================================== */
+
+.application-field input,
+.application-field textarea {
+  width: 100%;
+
+  box-sizing: border-box;
+
+  padding: 14px 15px;
+
+  border: 1px solid #d5ddd7;
+
+  border-radius: 10px;
+
+  outline: none;
+
+  background: white;
+
+  color: #20251f;
+
+  font-size: 15px;
+
+  font-family: inherit;
+
+  transition: 0.2s;
+}
+
+.application-field textarea {
+  resize: vertical;
+}
+
+.application-field input:focus,
+.application-field textarea:focus {
+  border-color: #527565;
+
+  box-shadow:
+    0 0 0 3px
+    rgba(82, 117, 101, 0.1);
+}
+
+.application-field input::placeholder,
+.application-field textarea::placeholder {
+  color: #9aa39e;
+}
+
+
+/* ==========================================
+   APPLICATION SUCCESS
+========================================== */
+
+.application-success {
+  margin-top: 18px;
+
+  padding: 13px 15px;
+
+  border-radius: 9px;
+
+  background: #eaf7ef;
+
+  border: 1px solid #c8e6d3;
+
+  color: #247044;
+
+  font-weight: 600;
+}
+
+
+/* ==========================================
+   APPLICATION ERROR
+========================================== */
+
+.application-error {
+  margin-top: 18px;
+
+  padding: 13px 15px;
+
+  border-radius: 9px;
+
+  background: #fff0f0;
+
+  border: 1px solid #f0caca;
+
+  color: #b83232;
+}
+
+
+/* ==========================================
+   APPLICATION BUTTON
+========================================== */
+
+.application-form .apply-button {
+  width: 100%;
+
+  margin-top: 22px;
+
+  padding: 16px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  background: #20382b;
+
+  color: white;
+
+  font-size: 16px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+.application-form .apply-button:hover {
+  background: #365846;
+}
+
+.application-form .apply-button:disabled {
+  opacity: 0.6;
+
+  cursor: not-allowed;
+}
+
+
+/* ==========================================
+   ACTION BUTTONS
+========================================== */
+
+.details-actions {
+  margin-top: 25px;
+
+  display: grid;
+
+  grid-template-columns: 1fr;
+
+  gap: 15px;
+}
+
+.contact-button {
+  padding: 17px;
+
+  border-radius: 10px;
+
+  font-size: 16px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+
+  background: white;
+
+  border: 1px solid #20382b;
+
+  color: #20382b;
+}
+
+.contact-button:hover {
+  background: #edf4ef;
+}
+
+
+/* ==========================================
+   OWNER VIEW
+========================================== */
+
+.owner-view-message {
+  margin-top: 30px;
+
+  padding: 20px;
+
+  border-radius: 12px;
+
+  background: #eef4ef;
+
+  color: #365846;
+}
+
+.owner-view-message strong {
+  display: block;
+
+  font-size: 16px;
+}
+
+.owner-view-message p {
+  margin: 5px 0 0;
+
+  color: #68716c;
+}
+
+
+/* ==========================================
+   UNAVAILABLE
+========================================== */
+
+.unavailable-message {
+  margin-top: 30px;
+
+  padding: 18px;
+
+  border-radius: 12px;
+
+  background: #fff4e5;
+
+  border: 1px solid #f0d5aa;
+
+  color: #a66408;
+
+  font-weight: 600;
+}
+
+
+/* ==========================================
+   CONTACT MODAL OVERLAY
+========================================== */
+
+.contact-overlay {
+  position: fixed;
+
+  inset: 0;
+
+  background:
+    rgba(20, 30, 24, 0.55);
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  padding: 20px;
+
+  z-index: 1000;
+}
+
+
+/* ==========================================
+   CONTACT MODAL
+========================================== */
+
+.contact-modal {
+  width: 100%;
+
+  max-width: 550px;
+
+  max-height: 90vh;
+
+  overflow-y: auto;
+
+  background: white;
+
+  border-radius: 22px;
+
+  padding: 35px;
+
+  position: relative;
+
+  box-sizing: border-box;
+
+  box-shadow:
+    0 25px 70px
+    rgba(0, 0, 0, 0.2);
+}
+
+.contact-close {
+  position: absolute;
+
+  top: 18px;
+
+  right: 20px;
+
+  width: 38px;
+
+  height: 38px;
+
+  border: none;
+
+  border-radius: 50%;
+
+  background: #f1f3f1;
+
+  font-size: 25px;
+
+  color: #303832;
+
+  cursor: pointer;
+}
+
+.contact-close:hover {
+  background: #e4e9e5;
+}
+
+.contact-label {
+  margin: 0 0 8px;
+
+  color: #527565;
+
+  font-size: 12px;
+
+  font-weight: 700;
+
+  letter-spacing: 3px;
+}
+
+.contact-modal h2 {
+  margin: 0;
+
+  font-size: 30px;
+
+  color: #20251f;
+}
+
+.contact-property {
+  margin-top: 8px;
+
+  color: #68716c;
+}
+
+
+/* ==========================================
+   CONTACT OWNER DETAILS
+========================================== */
+
+.contact-owner-details {
+  margin-top: 25px;
+
+  padding: 17px;
+
+  background: #f5f8f5;
+
+  border-radius: 14px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 15px;
+}
+
+.contact-owner-avatar {
+  width: 52px;
+
+  height: 52px;
+
+  border-radius: 50%;
+
+  background: #dce8df;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  color: #356048;
+
+  font-size: 21px;
+
+  font-weight: 700;
+}
+
+.contact-owner-details strong {
+  display: block;
+
+  font-size: 16px;
+
+  color: #20251f;
+}
+
+.contact-owner-details span {
+  display: block;
+
+  margin-top: 4px;
+
+  font-size: 14px;
+
+  color: #68716c;
+}
+
+
+/* ==========================================
+   CONTACT MESSAGE
+========================================== */
+
+.contact-message-label {
+  display: block;
+
+  margin-top: 25px;
+
+  margin-bottom: 8px;
+
+  font-size: 14px;
+
+  font-weight: 700;
+
+  color: #303832;
+}
+
+.contact-message-input {
+  width: 100%;
+
+  box-sizing: border-box;
+
+  resize: vertical;
+
+  padding: 14px;
+
+  border: 1px solid #d8ddd9;
+
+  border-radius: 10px;
+
+  font-family: inherit;
+
+  font-size: 15px;
+
+  outline: none;
+}
+
+.contact-message-input:focus {
+  border-color: #527565;
+
+  box-shadow:
+    0 0 0 3px
+    rgba(82, 117, 101, 0.1);
+}
+
+
+/* ==========================================
+   CONTACT ERROR
+========================================== */
+
+.contact-error {
+  margin-top: 12px;
+
+  padding: 11px 13px;
+
+  border-radius: 8px;
+
+  background: #fff0f0;
+
+  border: 1px solid #f0caca;
+
+  color: #b83232;
+
+  font-size: 14px;
+}
+
+
+/* ==========================================
+   CONTACT SUCCESS
+========================================== */
+
+.contact-success {
+  margin-top: 12px;
+
+  padding: 11px 13px;
+
+  border-radius: 8px;
+
+  background: #eaf7ef;
+
+  border: 1px solid #c8e6d3;
+
+  color: #247044;
+
+  font-size: 14px;
+}
+
+
+/* ==========================================
+   CONTACT MODAL BUTTONS
+========================================== */
+
+.contact-modal-actions {
+  display: grid;
+
+  grid-template-columns:
+    1fr 1fr;
+
+  gap: 12px;
+
+  margin-top: 20px;
+}
+
+.contact-cancel,
+.contact-send {
+  padding: 14px;
+
+  border-radius: 10px;
+
+  font-size: 15px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+.contact-cancel {
+  background: white;
+
+  border: 1px solid #d0d7d2;
+
+  color: #303832;
+}
+
+.contact-cancel:hover {
+  background: #f5f7f5;
+}
+
+.contact-send {
+  border: none;
+
+  background: #20382b;
+
+  color: white;
+}
+
+.contact-send:hover {
+  background: #365846;
+}
+
+.contact-cancel:disabled,
+.contact-send:disabled {
+  opacity: 0.6;
+
+  cursor: not-allowed;
+}
+
+
+/* ==========================================
+   LOADING / ERROR STATES
+========================================== */
+
+.details-state {
+  min-height: 100vh;
+
+  background: #f7f7f2;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  justify-content: center;
+
+  text-align: center;
+
+  padding: 30px;
+}
+
+.details-state h2 {
+  color: #20251f;
+}
+
+.details-state a {
+  color: #527565;
+
+  font-weight: 700;
+
+  text-decoration: none;
+}
+
+.loading-icon {
+  font-size: 45px;
+
+  margin-bottom: 10px;
+}
+
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width: 750px) {
+
+  .details-page {
+    padding: 25px 20px;
+  }
+
+  .details-content {
+    padding: 30px 25px;
+  }
+
+  .details-content h1 {
+    font-size: 32px;
+  }
+
+  .details-features {
+    grid-template-columns: 1fr;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .price-section {
+    flex-direction: column;
+
+    gap: 20px;
+  }
+
+  .deposit {
+    text-align: left;
+  }
+
+  .application-form {
+    padding: 25px;
+  }
+
+}
+
+
+@media (max-width: 500px) {
+
+  .details-image {
+    height: 230px;
+  }
+
+  .details-content {
+    padding: 25px 20px;
+  }
+
+  .details-content h1 {
+    font-size: 30px;
+  }
+
+  .application-form {
+    padding: 20px;
+  }
+
+  .contact-modal {
+    padding: 25px 20px;
+  }
+
+  .contact-modal-actions {
+    grid-template-columns: 1fr;
+  }
+
+}

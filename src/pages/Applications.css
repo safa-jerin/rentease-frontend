@@ -1,0 +1,393 @@
+.applications-page {
+  min-height: 100vh;
+  padding: 55px 7% 80px;
+  background: #f7f6f2;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.applications-header {
+  max-width: 1200px;
+  margin: 0 auto 35px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 30px;
+}
+
+.applications-label {
+  color: #55745d;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.applications-header h1 {
+  font-size: 46px;
+  letter-spacing: -2px;
+  margin-bottom: 10px;
+}
+
+.applications-header p:last-child {
+  color: #777;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.browse-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 12px 18px;
+
+  background: #26352a;
+  color: white;
+
+  border-radius: 8px;
+
+  text-decoration: none;
+
+  font-size: 12px;
+  font-weight: 600;
+
+  transition: 0.2s;
+}
+
+.browse-button:hover {
+  background: #55745d;
+}
+
+/* =========================
+   SUMMARY
+========================= */
+
+.application-summary {
+  max-width: 1200px;
+  margin: 0 auto 25px;
+
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  background: white;
+
+  padding: 18px 22px;
+
+  border-radius: 14px;
+
+  border: 1px solid #e5e5df;
+}
+
+.summary-icon {
+  width: 45px;
+  height: 45px;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 10px;
+
+  background: #e6eee7;
+
+  font-size: 20px;
+}
+
+.application-summary div:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.application-summary strong {
+  font-size: 20px;
+}
+
+.application-summary span {
+  color: #888;
+  font-size: 11px;
+}
+
+/* =========================
+   APPLICATION LIST
+========================= */
+
+.applications-list {
+  max-width: 1200px;
+  margin: auto;
+
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* =========================
+   APPLICATION CARD
+========================= */
+
+.application-card {
+  background: white;
+
+  border: 1px solid #e5e5df;
+  border-radius: 16px;
+
+  padding: 20px;
+
+  display: grid;
+
+  grid-template-columns:
+    1.5fr
+    1fr
+    1.2fr
+    auto;
+
+  align-items: center;
+
+  gap: 25px;
+
+  transition: 0.2s;
+}
+
+.application-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(30, 40, 30, 0.07);
+}
+
+/* =========================
+   PROPERTY
+========================= */
+
+.application-property {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.application-image {
+  width: 75px;
+  height: 75px;
+
+  flex-shrink: 0;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 12px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #d9e2d9,
+      #91a692
+    );
+
+  font-size: 30px;
+}
+
+.property-type {
+  color: #55745d;
+
+  font-size: 10px;
+  font-weight: 700;
+
+  letter-spacing: 1.5px;
+
+  text-transform: uppercase;
+
+  margin-bottom: 5px;
+}
+
+.application-property h2 {
+  font-size: 17px;
+  margin-bottom: 5px;
+}
+
+.application-location {
+  color: #777;
+  font-size: 12px;
+}
+
+/* =========================
+   INFO
+========================= */
+
+.application-info {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.info-item {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.info-item span {
+  color: #999;
+  font-size: 9px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.info-item strong {
+  font-size: 12px;
+
+  max-width: 220px;
+
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* =========================
+   STATUS
+========================= */
+
+.application-status {
+  display: flex;
+  justify-content: center;
+}
+
+.status-badge {
+  padding: 8px 13px;
+
+  border-radius: 20px;
+
+  font-size: 10px;
+  font-weight: 700;
+
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Pending */
+
+.status-badge.pending {
+  background: #fff2d8;
+  color: #a66a00;
+}
+
+/* Approved */
+
+.status-badge.approved {
+  background: #e1f1e4;
+  color: #397047;
+}
+
+/* Rejected */
+
+.status-badge.rejected {
+  background: #f8e2e2;
+  color: #a14444;
+}
+
+/* =========================
+   EMPTY
+========================= */
+
+.empty-applications {
+  max-width: 600px;
+
+  margin: 70px auto;
+
+  padding: 60px 30px;
+
+  background: white;
+
+  border: 1px solid #e5e5df;
+
+  border-radius: 18px;
+
+  text-align: center;
+}
+
+.empty-icon {
+  font-size: 45px;
+  margin-bottom: 15px;
+}
+
+.empty-applications h2 {
+  margin-bottom: 10px;
+}
+
+.empty-applications p {
+  color: #777;
+  margin-bottom: 25px;
+}
+
+/* =========================
+   LOADING / ERROR
+========================= */
+
+.applications-state {
+  min-height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+
+  justify-content: center;
+  align-items: center;
+
+  gap: 18px;
+
+  text-align: center;
+
+  background: #f7f6f2;
+
+  color: #555;
+}
+
+.applications-state a {
+  color: #55745d;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 950px) {
+
+  .application-card {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .application-status {
+    justify-content: flex-start;
+  }
+
+}
+
+@media (max-width: 650px) {
+
+  .applications-page {
+    padding: 40px 5% 60px;
+  }
+
+  .applications-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .applications-header h1 {
+    font-size: 38px;
+  }
+
+  .application-card {
+    grid-template-columns: 1fr;
+  }
+
+  .application-info {
+    border-top: 1px solid #eee;
+    padding-top: 15px;
+  }
+
+}

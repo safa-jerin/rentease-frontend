@@ -1,0 +1,276 @@
+/* ==========================================
+   PROPERTY CARD
+========================================== */
+
+.property-card {
+  background: white;
+
+  border-radius: 20px;
+
+  overflow: hidden;
+
+  border: 1px solid #e3e8e4;
+
+  box-shadow:
+    0 10px 30px
+    rgba(30, 50, 40, 0.07);
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+
+  height: 100%;
+
+  display: flex;
+
+  flex-direction: column;
+}
+
+
+.property-card:hover {
+  transform: translateY(-5px);
+
+  box-shadow:
+    0 18px 40px
+    rgba(30, 50, 40, 0.12);
+}
+
+
+/* ==========================================
+   IMAGE
+========================================== */
+
+.property-card-image {
+  height: 230px;
+
+  position: relative;
+
+  overflow: hidden;
+
+  background: #dfe8e1;
+}
+
+
+.property-card-image img {
+  width: 100%;
+
+  height: 100%;
+
+  object-fit: cover;
+
+  display: block;
+
+  transition:
+    transform 0.4s ease;
+}
+
+
+.property-card:hover
+.property-card-image img {
+  transform: scale(1.05);
+}
+
+
+/* ==========================================
+   STATUS
+========================================== */
+
+.property-status {
+  position: absolute;
+
+  top: 16px;
+
+  right: 16px;
+
+  padding: 8px 13px;
+
+  border-radius: 20px;
+
+  background: white;
+
+  color: #356048;
+
+  font-size: 12px;
+
+  font-weight: 800;
+
+  box-shadow:
+    0 4px 12px
+    rgba(0, 0, 0, 0.1);
+}
+
+
+/* ==========================================
+   CONTENT
+========================================== */
+
+.property-card-content {
+  padding: 24px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  flex: 1;
+}
+
+
+.property-card-type {
+  margin: 0 0 7px;
+
+  color: #527565;
+
+  font-size: 11px;
+
+  font-weight: 800;
+
+  letter-spacing: 2px;
+}
+
+
+.property-card-content h2 {
+  margin: 0;
+
+  color: #20251f;
+
+  font-size: 23px;
+
+  line-height: 1.25;
+}
+
+
+.property-card-location {
+  margin: 10px 0 0;
+
+  color: #68716c;
+
+  font-size: 14px;
+}
+
+
+/* ==========================================
+   FEATURES
+========================================== */
+
+.property-card-features {
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 8px;
+
+  margin-top: 18px;
+}
+
+
+.property-card-features span {
+  padding: 7px 10px;
+
+  background: #f4f7f4;
+
+  border-radius: 8px;
+
+  color: #53615a;
+
+  font-size: 12px;
+}
+
+
+/* ==========================================
+   BOTTOM
+========================================== */
+
+.property-card-bottom {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  gap: 15px;
+
+  margin-top: auto;
+
+  padding-top: 22px;
+}
+
+
+.property-price strong {
+  color: #20382b;
+
+  font-size: 22px;
+}
+
+
+.property-price span {
+  color: #7a827d;
+
+  font-size: 12px;
+
+  margin-left: 3px;
+}
+
+
+/* ==========================================
+   VIEW BUTTON
+========================================== */
+
+.view-property-button {
+  padding: 11px 15px;
+
+  border-radius: 9px;
+
+  background: #20382b;
+
+  color: white;
+
+  text-decoration: none;
+
+  font-size: 13px;
+
+  font-weight: 700;
+
+  white-space: nowrap;
+
+  transition: 0.2s;
+}
+
+
+.view-property-button:hover {
+  background: #365846;
+}
+
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width: 600px) {
+
+  .property-card-image {
+    height: 200px;
+  }
+
+  .property-card-content {
+    padding: 20px;
+  }
+
+  .property-card-content h2 {
+    font-size: 20px;
+  }
+
+  .property-card-bottom {
+    flex-direction: column;
+
+    align-items: flex-start;
+  }
+
+  .view-property-button {
+    width: 100%;
+
+    text-align: center;
+
+    box-sizing: border-box;
+  }
+
+}

@@ -1,0 +1,284 @@
+.properties-page {
+  min-height: 100vh;
+  padding: 55px 7%;
+  background: #f7f6f2;
+}
+
+/* =========================
+   PAGE HEADER
+========================= */
+
+.properties-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 45px;
+}
+
+.page-label {
+  color: #55745d;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.properties-header h1 {
+  font-size: 48px;
+  letter-spacing: -2px;
+  margin-bottom: 10px;
+}
+
+.properties-header h1 span {
+  color: #55745d;
+}
+
+.properties-header p {
+  color: #777;
+}
+
+.property-count {
+  padding: 12px 18px;
+  background: white;
+  border: 1px solid #e4e5df;
+  border-radius: 10px;
+  color: #55745d;
+  font-weight: 600;
+}
+
+/* =========================
+   PROPERTY GRID
+========================= */
+
+.property-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+/* =========================
+   PROPERTY CARD
+========================= */
+
+.property-card {
+  background: white;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid #e7e7e2;
+  transition: 0.25s;
+}
+
+.property-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 18px 40px rgba(30, 40, 30, 0.1);
+}
+
+/* =========================
+   PROPERTY IMAGE
+========================= */
+
+.property-image-placeholder {
+  height: 220px;
+  position: relative;
+  display: grid;
+  place-items: center;
+
+  background:
+    linear-gradient(
+      135deg,
+      #d9e2d9,
+      #91a692
+    );
+}
+
+.property-image-placeholder > span {
+  font-size: 65px;
+}
+
+/* =========================
+   FAVORITE BUTTON
+========================= */
+
+.favorite-button {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+
+  width: 40px;
+  height: 40px;
+
+  border: none;
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.9);
+
+  font-size: 20px;
+  color: #555;
+
+  transition: 0.2s;
+}
+
+.favorite-button:hover {
+  background: white;
+  transform: scale(1.05);
+}
+
+/* =========================
+   PROPERTY INFO
+========================= */
+
+.property-info {
+  padding: 20px;
+}
+
+.property-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.property-top h3 {
+  font-size: 18px;
+  margin: 0;
+  line-height: 1.3;
+}
+
+/* =========================
+   AVAILABLE BADGE
+========================= */
+
+.available {
+  background: #e5eee6;
+  color: #55745d;
+  padding: 5px 8px;
+  border-radius: 20px;
+  font-size: 10px;
+  white-space: nowrap;
+}
+
+/* =========================
+   LOCATION
+========================= */
+
+.location {
+  color: #777;
+  font-size: 13px;
+  margin: 10px 0 18px;
+}
+
+/* =========================
+   PROPERTY DETAILS
+========================= */
+
+.property-details {
+  display: flex;
+  gap: 15px;
+  color: #777;
+  font-size: 12px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #eee;
+}
+
+/* =========================
+   PRICE + VIEW BUTTON
+========================= */
+
+.property-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 18px;
+}
+
+.property-bottom strong {
+  font-size: 19px;
+}
+
+.property-bottom span {
+  color: #888;
+  font-size: 11px;
+}
+
+.view-button {
+  border: none;
+  background: #26352a;
+  color: white;
+  padding: 10px 13px;
+  border-radius: 7px;
+  font-size: 11px;
+
+  /* React Link styling */
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  transition: 0.2s;
+}
+
+.view-button:hover {
+  background: #55745d;
+  transform: translateY(-1px);
+}
+
+/* =========================
+   LOADING / ERROR / EMPTY
+========================= */
+
+.loading,
+.error,
+.empty {
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.loading {
+  color: #55745d;
+}
+
+.error {
+  color: #b04444;
+}
+
+.empty h2 {
+  margin-bottom: 10px;
+}
+
+.empty p {
+  color: #777;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 1000px) {
+
+  .property-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+@media (max-width: 650px) {
+
+  .properties-page {
+    padding: 40px 5%;
+  }
+
+  .properties-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .properties-header h1 {
+    font-size: 38px;
+  }
+
+  .property-grid {
+    grid-template-columns: 1fr;
+  }
+
+}

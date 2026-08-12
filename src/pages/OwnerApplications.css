@@ -1,0 +1,562 @@
+.owner-page {
+  min-height: 100vh;
+  background: #f7f7f2;
+  padding: 70px 8%;
+  color: #20251f;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.owner-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.owner-eyebrow {
+  margin: 0 0 12px;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  color: #527565;
+}
+
+.owner-header h1 {
+  margin: 0;
+  font-size: 56px;
+  line-height: 1.05;
+  font-weight: 800;
+}
+
+.owner-subtitle {
+  margin: 16px 0 0;
+  font-size: 21px;
+  color: #65706b;
+}
+
+
+/* =========================
+   BROWSE BUTTON
+========================= */
+
+.browse-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 175px;
+  padding: 15px 24px;
+
+  border-radius: 10px;
+
+  background: #20382b;
+  color: white;
+
+  text-decoration: none;
+  font-weight: 700;
+
+  transition: 0.2s;
+}
+
+.browse-button:hover {
+  background: #365846;
+}
+
+
+/* =========================
+   SUMMARY
+========================= */
+
+.applications-summary {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+
+  background: white;
+  border: 1px solid #e0e3df;
+  border-radius: 22px;
+
+  padding: 28px 32px;
+  margin-bottom: 40px;
+}
+
+.summary-icon {
+  width: 64px;
+  height: 64px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 15px;
+
+  background: #e5f0e9;
+
+  font-size: 30px;
+}
+
+.applications-summary strong {
+  display: block;
+  font-size: 30px;
+  line-height: 1;
+}
+
+.applications-summary span {
+  display: block;
+  margin-top: 7px;
+  color: #6b7771;
+}
+
+
+/* =========================
+   APPLICATION LIST
+========================= */
+
+.applications-list {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+
+/* =========================
+   APPLICATION CARD
+========================= */
+
+.application-card {
+  background: white;
+  border: 1px solid #e0e3df;
+  border-radius: 25px;
+
+  padding: 34px;
+
+  box-shadow: 0 12px 35px rgba(30, 50, 40, 0.05);
+}
+
+
+/* =========================
+   PROPERTY
+========================= */
+
+.application-property {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+
+  margin-bottom: 35px;
+}
+
+.property-image {
+  width: 120px;
+  height: 120px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 18px;
+
+  background: linear-gradient(
+    135deg,
+    #dce8df,
+    #a9bba9
+  );
+
+  font-size: 48px;
+}
+
+.property-info {
+  flex: 1;
+}
+
+.property-type {
+  margin: 0 0 8px;
+
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 4px;
+
+  color: #527565;
+}
+
+.property-info h2 {
+  margin: 0;
+
+  font-size: 30px;
+  line-height: 1.1;
+}
+
+.property-location {
+  margin: 12px 0 0;
+
+  font-size: 18px;
+  color: #65706b;
+}
+
+
+/* =========================
+   TENANT INFORMATION
+========================= */
+
+.tenant-info {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+
+  margin-bottom: 30px;
+}
+
+.info-item span,
+.application-message span {
+  display: block;
+
+  margin-bottom: 8px;
+
+  font-size: 13px;
+  letter-spacing: 1px;
+
+  color: #73817a;
+}
+
+.info-item strong {
+  display: block;
+
+  font-size: 17px;
+  color: #20251f;
+
+  word-break: break-word;
+}
+
+
+/* =========================
+   MESSAGE
+========================= */
+
+.application-message {
+  padding-top: 25px;
+  border-top: 1px solid #e4e7e4;
+
+  margin-bottom: 25px;
+}
+
+.application-message p {
+  margin: 0;
+
+  font-size: 17px;
+  line-height: 1.5;
+
+  color: #303832;
+}
+
+
+/* =========================
+   ACTION AREA
+========================= */
+
+.application-actions {
+  padding-top: 25px;
+
+  border-top: 1px solid #e4e7e4;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+
+  padding: 9px 18px;
+
+  border-radius: 30px;
+
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+
+/* APPROVED */
+
+.status-badge.approved {
+  background: #def1e6;
+  color: #24704a;
+}
+
+
+/* PENDING */
+
+.status-badge.pending {
+  background: #fff0d2;
+  color: #a86b00;
+}
+
+
+/* REJECTED */
+
+.status-badge.rejected {
+  background: #fde1e1;
+  color: #b83232;
+}
+
+
+/* =========================
+   STATUS MESSAGE
+========================= */
+
+.status-message {
+  margin: 10px 0 0;
+
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.approved-message {
+  color: #227447;
+}
+
+.rejected-message {
+  color: #bd3535;
+}
+
+.pending-message {
+  color: #a06a00;
+}
+
+
+/* =========================
+   ACTION BUTTONS
+========================= */
+
+.action-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.action-buttons button {
+  border: none;
+
+  padding: 13px 22px;
+
+  border-radius: 10px;
+
+  font-size: 15px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+
+/* APPROVE */
+
+.approve-button {
+  background: #20382b;
+  color: white;
+}
+
+.approve-button:hover {
+  background: #365846;
+}
+
+
+/* REJECT */
+
+.reject-button {
+  background: #fff;
+  color: #b83232;
+
+  border: 1px solid #e0a0a0 !important;
+}
+
+.reject-button:hover {
+  background: #fff0f0;
+}
+
+
+/* =========================
+   EMPTY
+========================= */
+
+.empty-box {
+  max-width: 660px;
+
+  margin: 70px auto;
+
+  padding: 80px 30px;
+
+  text-align: center;
+
+  background: white;
+
+  border: 1px solid #e0e3df;
+
+  border-radius: 25px;
+}
+
+.empty-icon {
+  font-size: 50px;
+  margin-bottom: 20px;
+}
+
+.empty-box h2 {
+  margin: 0 0 10px;
+  font-size: 28px;
+}
+
+.empty-box p {
+  margin: 0;
+
+  font-size: 17px;
+  color: #6b7771;
+}
+
+
+/* =========================
+   LOADING
+========================= */
+
+.loading-box,
+.error-box {
+  max-width: 600px;
+
+  margin: 100px auto;
+
+  padding: 60px;
+
+  text-align: center;
+
+  background: white;
+
+  border: 1px solid #e0e3df;
+
+  border-radius: 25px;
+}
+
+.loading-icon {
+  font-size: 45px;
+  margin-bottom: 15px;
+}
+
+.loading-box h2,
+.error-box h2 {
+  margin: 0 0 10px;
+}
+
+.loading-box p {
+  color: #6b7771;
+}
+
+
+/* =========================
+   ERROR
+========================= */
+
+.error-box h2 {
+  color: #c63d3d;
+}
+
+.retry-button {
+  margin-top: 20px;
+
+  padding: 13px 25px;
+
+  border: none;
+  border-radius: 10px;
+
+  background: #20382b;
+  color: white;
+
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+
+  .owner-page {
+    padding: 50px 5%;
+  }
+
+  .owner-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .owner-header h1 {
+    font-size: 42px;
+  }
+
+  .tenant-info {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .application-actions {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+}
+
+
+@media (max-width: 600px) {
+
+  .owner-page {
+    padding: 35px 20px;
+  }
+
+  .owner-header h1 {
+    font-size: 36px;
+  }
+
+  .owner-subtitle {
+    font-size: 17px;
+  }
+
+  .application-card {
+    padding: 22px;
+  }
+
+  .application-property {
+    align-items: flex-start;
+  }
+
+  .property-image {
+    width: 85px;
+    height: 85px;
+    font-size: 35px;
+  }
+
+  .property-info h2 {
+    font-size: 23px;
+  }
+
+  .tenant-info {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .action-buttons {
+    width: 100%;
+  }
+
+  .action-buttons button {
+    flex: 1;
+  }
+
+}
